@@ -1,0 +1,21 @@
+{
+  "name": "salaryapi",
+  "displayName": "SalaryAPI",
+  "version": "1.0.7",
+  "description": "Compare salaries and estimate take-home pay.",
+  "author": {
+    "name": "Mentorsko Ltd."
+  },
+  "homepage": "https://salaryapi.com",
+  "repository": "https://github.com/DYanis/salaryapi-claude",
+  "license": "MIT",
+  "keywords": [
+    "salary",
+    "salary benchmarks",
+    "take-home pay",
+    "net salary",
+    "compensation"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://salaryapi.com/privacy"
+}

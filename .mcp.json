@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "salaryapi": {
+      "type": "http",
+      "url": "https://salaryapi.com/mcp"
+    }
+  }
+}
