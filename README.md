@@ -16,6 +16,8 @@
 | “If I earn €5,000 a month before tax in Bulgaria, how much do I take home?” | Estimated monthly net pay and a breakdown of deductions. |
 | “How many searches do I have left?” | Your plan, remaining searches and reset time, when available. |
 
+Take-home pay estimates are not professional tax advice.
+
 > **Tip** · Salary searches share a limit with the website. Pay calculations and limit checks use no searches.
 
 ## Privacy

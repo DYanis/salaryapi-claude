@@ -33,6 +33,8 @@ The calculator uses current defaults. For a different year, region, filing statu
 
 Show the estimated net pay for the requested period with the currency, returned deductions, relevant assumptions, and supplied website and calculator links. Do not invent missing taxes or promise an exact payslip. Calculations do not use the search allowance or create search history.
 
+Take-home pay estimates are not professional tax advice. Include this note once in the user's language whenever you give a take-home pay estimate.
+
 ## Check the allowance and handle errors
 
 Use `get_salary_quota` for account limits, reset times, or a planned comparison. It costs no searches. Show the plan and reset time when available. If `unlimited` is true, say searches are unlimited. Otherwise use `remaining`. If `allowed` is false, stop before searching.
