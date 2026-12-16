@@ -1,5 +1,3 @@
-![SalaryAPI](.claude-plugin/mark.png)
-
 # SalaryAPI for Claude
 
 **Compare salaries and estimate take-home pay in one conversation.**
